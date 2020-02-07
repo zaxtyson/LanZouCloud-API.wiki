@@ -6,5 +6,5 @@
 
 <p align="center">
 本文档随时可能更新，请确保 API 版本对应: 
-<img src="https://img.shields.io/badge/version-2.3.1-blue?logo=iCloud">
+<img src="https://img.shields.io/badge/version-2.3.2-blue?logo=iCloud">
 </p>
