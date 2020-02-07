@@ -4,7 +4,6 @@
 
 <h1 align="center">- 蓝奏云 API 文档 -</h1>
 
-<p align="center">
-本文档随时可能更新，请确保 API 版本对应: 
-<img src="https://img.shields.io/badge/version-2.3.2-blue?logo=iCloud">
-</p>
+- 本文档随时可能更新，请确保 API 版本对应: ![](https://img.shields.io/badge/version-2.3.2-blue?logo=iCloud)
+
+- 请注意，相比上一个版本，发生变化的页面通过 `*` 标注
